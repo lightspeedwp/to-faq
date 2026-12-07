@@ -1,0 +1,15 @@
+# Files and folders left out of the deployed plugin (WP-CLI dist-archive format).
+# The plugin only loads to-faq.php, includes/, build/, languages/, parts/ and patterns/.
+/.editorconfig
+/.gitignore
+/.mergify.yml
+/.nvmrc
+/README.md
+/package.json
+/package-lock.json
+/playwright.config.ts
+/renovate.json
+/webpack.config.cjs
+/scripts/
+/src/
+/tests/
