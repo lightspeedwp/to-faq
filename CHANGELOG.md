@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Updated npm dependencies to the latest versions allowed by `package.json` and applied the non-breaking `npm audit` fixes. The critical (`cross-spawn`) and high (`ws`, `http-proxy-middleware`, `serialize-javascript`) advisories in the dev toolchain are resolved. 13 low/moderate advisories remain in the `@wordpress/scripts` toolchain, with no non-breaking fix.
+- CI runs on Node 26 (`.nvmrc`) instead of Node 24; `@wordpress/scripts` 37 supports `>=26.0.0`.
+- Bumped the pinned `getsentry/action-release` from v3.9.1 to v3.9.2.
+
 ## [0.1.0] - 2026-12-07
 
 ### Fixed
